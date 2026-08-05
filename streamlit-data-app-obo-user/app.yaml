@@ -6,6 +6,6 @@ command: [
 
 env:
   - name: "DATABRICKS_WAREHOUSE_ID"
-    valueFrom: "sql-warehouse"
+    value: "37d1e609753fa352"
   - name: STREAMLIT_BROWSER_GATHER_USAGE_STATS
     value: "false"
